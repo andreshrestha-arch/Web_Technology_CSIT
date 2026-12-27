@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information and Registration</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Information and Registration Portal</h1>
+    </header>
+
+    <nav>
+        <a href="#students">Student Records</a> 
+        <a href="#registration">Registration Form</a> 
+    </nav>
+
+    <main>
+        <section id="students">
+            <h2>Student Information Table</h2>
+
+            <article>
+
+                <table border="1">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Student ID</th>
+                            <th scope="col">Full Name</th>
+                            <th scope="col">Gender</th>
+                            <th scope="col">Program</th>
+                            <th scope="col">Year</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Ram</td>
+                            <td>Male</td>
+                            <td rowspan="2">BSc. CSIT</td>
+                            <td>First</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Priya</td>
+                            <td>Female</td>
+                            <td>Second</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Shyam</td>
+                            <td>Male</td>
+                            <td>BBA</td>
+                            <td>First</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Sita</td>
+                            <td>Female</td>
+                            <td>BBA</td>
+                            <td>Third</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Gita</td>
+                            <td>Female</td>
+                            <td>BSc. CSIT</td>
+                            <td>Second</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="5">Total students= 5</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </article>
+        </section>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="get">
+                <p>
+                    <label for="fullname">Full Name: *</label>
+                    <input type="text" id="fullname" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address: *</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number: *</label>
+                    <input type="tel" id="phone" name="phone" minlength="10" maxlength="10" required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth: *</label>
+                    <input type="date" id="dob" name="dob" min="1950-01-01" max="2010-12-31" required>
+                </p>
+
+                <p>
+                    <label for="address">Address: *</label>
+                    <textarea id="address" name="address" maxlength="250" required></textarea>
+                </p>
+
+                <label>Gender: *</label>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+
+                <p>
+                    <label for="program">Program: *</label>
+                    <select id="program" name="program" required>
+                        <option value="">-- Select a program --</option>
+                        <option value="BSc. CSIT">BSc. CSIT</option>
+                        <option value="BBA">BBA</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </p>
+
+                <label for="Interests">Interests (select all that apply):</label>
+
+                <input type="checkbox" id="programming" name="interests" value="Programming">
+                <label for="programming">Programming</label>
+
+                <input type="checkbox" id="sports" name="interests" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music" name="interests" value="Music">
+                <label for="music">Music</label>
+
+                <input type="checkbox" id="reading" name="interests" value="Reading">
+                <label for="reading">Reading</label>
+
+                <input type="checkbox" id="art" name="interests" value="Art">
+                <label for="art">Art</label>
+
+                <br><br>
+
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset Form</button>
+            </form>
+        </section>
+</body>
+
+</html>
